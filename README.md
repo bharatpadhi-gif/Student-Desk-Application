@@ -40,3 +40,44 @@ Make sure you have the following installed:
    ```bash
    git clone https://github.com/your-username/educonnect.git
    cd educonnect
+
+5. **Run the Application:**
+   - Start the backend server:
+     ```bash
+     cd backend
+     npm run dev
+     ```
+   - Start the frontend development server (in a new terminal):
+     ```bash
+     cd frontend
+     npm start
+     ```
+
+The application should now be running on `http://localhost:3000`.
+
+## 📖 Usage
+
+1. **Sign Up / Log In:** Create an account using your student credentials.
+2. **Schedule a Session:** Navigate to the "Doubt Clearing" tab to request or offer help on specific subjects.
+3. **Share Resources:** Upload exam timetables and assignment prompts in the "Resources" section.
+4. **Form a Team:** Go to the "Projects" tab, post an idea, and invite peers to join your group.
+
+## 🤝 Contributing
+
+Contributions are what make the open-source community such an amazing place to learn and grow. Any contributions you make are **greatly appreciated**.
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## 📄 License
+
+Distributed under the MIT License. See `LICENSE` for more information.
+
+## 📧 Contact
+
+**[Your Name]** - [your-email@example.com](mailto:your-email@example.com)
+
+Project Link: [https://github.com/[your-username]/[your-repo]](https://github.com/[your-username]/[your-repo])
